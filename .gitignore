@@ -1,0 +1,8 @@
+# System Files
+.DS_Store
+Thumbs.db
+
+# Python and cahce
+__pycache__/
+*.py[cod]
+*$py.class
